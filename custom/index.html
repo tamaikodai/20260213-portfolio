@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link class="favicon"rel="shortcut icon" href="../custom/img/favicon.png" type="image/x-icon">
+</head>
+<body>
+    <header>
+        <h1>My Portfolio</h1>
+    </header>
+    <main>
+        <section id="profile">
+            <h2>Profile</h2>
+            <img src="../custom/img/icon.png" alt="プロフィール画像">
+            <div class="profile-text">
+                <p class="profile-name">Tamai Kodai</p>
+                <p class="profile-description">
+                    ・First-year student at TECH.C.<br>
+                    ・Major: Super IT Engineer Program<br>
+                    ・Currently studying IT<br>
+                    ・Living in Kanagawa, Japan<br>
+                </p>
+            </div>
+        </section>
+        <section id="skill">
+            <h2>Skill</h2>
+            <ul class="skill-items">
+                <li class="skill-item">
+                    <img class="scroll-fade"src="../custom/img/Adobe_Photoshop_CC_icon.svg.png" alt="スキル名">
+                    <h3>Photoshop</h3>
+                    <p class="skill-rate"><span>★★★★</span>☆</p>
+                    <p class="skill-desc">
+                        This is image editing software that allows for advanced editing such as photo processing, retouching, image composition, and color correction. It also allows for fine adjustments and the addition of special effects, and is widely used in web design and advertising production.
+                        <!-- 写真加工やレタッチ、画像合成、色調補正など高度な編集が可能な画像編集ソフト。細かな調整や特殊効果を加えることができ、Webデザインや広告制作にも幅広く活用されている。 -->
+                    </p>
+                </li>
+                <li class="skill-item">
+                    <img class="scroll-fade"src="../custom/img/Adobe_Illustrator_CC_icon.svg.png" alt="スキル名">
+                    <h3>illustrator</h3>
+                    <p class="skill-rate"><span>★★★★★</span></p>
+                    <p class="skill-desc">
+                        This vector design software can be used for a wide range of purposes, including creating logos, illustrations, flyers, posters, and web banners. It does not lose image quality even when enlarged or reduced, making it suitable for creating precise layouts and shapes.
+                        <!-- ロゴやイラスト、チラシ、ポスター、Webバナー制作などに幅広く活用できるベクター形式のデザインソフト。拡大縮小しても画質が劣化せず、正確なレイアウトや図形制作に適している。 -->
+                    </p>
+                </li>
+                <li class="skill-item">
+                    <img class="scroll-fade"src="../custom/img/pngwing.com.png" alt="スキル名">
+                    <h3>Figma</h3>
+                    <p class="skill-rate "><span>★★★</span>☆☆</p>
+                    <p class="skill-desc">
+                        A cloud-based design tool specializing in UI/UX design for websites and apps. It allows multiple people to collaborate in real time, and can be used to create wireframes and prototypes in one place.
+                        <!-- WebサイトやアプリのUI／UXデザインに特化したクラウド型デザインツール。複数人でのリアルタイム共同編集が可能で、ワイヤーフレーム作成からプロトタイプ制作まで一貫して行える。 -->
+                    </p>
+                </li>
+                
+            </ul>
+        </section>
+
+        <section id="Works">
+            <h2>Works</h2>
+            <div class="work-items">
+                <article class="work-item">
+                    <img class="work-thumb scroll-fade" src="../custom/img/work1.png" alt="作品タイトル">
+                    <h3>Collage</h3>
+                    <div class="work-links">
+                        <a href="https://"><img src="../custom/img/pngwing.com.png" alt="Figma">Figma</a>
+                        <a href="#"><img src="../custom/img/github-6980894_640.webp" alt="GitHub">GitHub</a>
+                         <a href="#"><img src="../custom/img/Adobe_Photoshop_CC_icon.svg.png" alt="Sample">Photoshop</a>
+                        <a href="#"><img src="../custom/img/Adobe_Illustrator_CC_icon.svg.png" alt="Custom">Illustrator</a>
+                    </div>
+                </article>
+                <article class="work-item">
+                    <img class="work-thumb scroll-fade" src="../custom/img/work2.png" alt="作品タイトル">
+
+                    <h3>Summer Card</h3>
+                    <div class="work-links">
+                        <a href="https://"><img src="../custom/img/pngwing.com.png" alt="Figma">Figma</a>
+                        <a href="#"><img src="../custom/img/github-6980894_640.webp" alt="GitHub">GitHub</a>
+                         <a href="#"><img src="../custom/img/Adobe_Photoshop_CC_icon.svg.png" alt="Sample">Photoshop</a>
+                        <a href="#"><img src="../custom/img/Adobe_Illustrator_CC_icon.svg.png" alt="Custom">Illustrator</a>
+                    </div>
+                </article>
+                <article class="work-item">
+                    <img class="work-thumb scroll-fade" src="../custom/img/work3.png" alt="作品タイトル">
+                    <h3>Card layout</h3>
+                    <div class="work-links">
+                        <a href="https://"><img src="../custom/img/pngwing.com.png" alt="Figma">Figma</a>
+                        <a href="#"><img src="../custom/img/github-6980894_640.webp" alt="GitHub">GitHub</a>
+                         <a href="#"><img src="../custom/img/Adobe_Photoshop_CC_icon.svg.png" alt="Sample">Photoshop</a>
+                        <a href="#"><img src="../custom/img/Adobe_Illustrator_CC_icon.svg.png" alt="Custom">Illustrator</a>
+                    </div>
+                </article>
+            </div>
+        </section>
+    </main>
+        <section2>
+      <div class="section-inner">
+        <h2>Review</h2>
+        <form action="program.php" method="post">
+          <dl>
+            <dt><label for="user-name">Name</label></dt>
+            <dd><input name="user-name" id="user-name" type="text"></dd>
+
+            <dt><label for="user-message">Message</label></dt>
+            <dd><input name="user-" id="user-message" ></dd>
+
+            <dt>Do you have an interest in the field of information technology?</dt>
+            <dd>
+              <input type="radio" name="review" value="はい" id="review-yes"><label for="review-yes">Yes</label>
+              <input type="radio" name="review" value="いいえ" id="review"><label for="swim-no">No</label>
+            </dd>
+          </dl>
+
+          <div class="form-submit">
+            <a href="custom/index2.html" class="submit-btn">Submit</a>
+          </div>
+        </form>
+      </div>
+    </section2>
+
+    <footer>
+        <small class="copyright">&copy;2026 My Portfolio</small>
+    </footer>
+    <script>
+window.addEventListener("scroll", function () {
+  const elements = document.querySelectorAll(".scroll-fade");
+  const windowHeight = window.innerHeight;
+
+  elements.forEach(function (element) {
+    const elementTop = element.getBoundingClientRect().top;
+
+    if (elementTop < windowHeight - 100) {
+      element.classList.add("show");
+    }
+  });
+});
+</script>
+
+</body>
+</html>

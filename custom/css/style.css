@@ -1,0 +1,300 @@
+@charset "UTF-8";
+
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+body{
+    margin: 0;
+    color: #d3deff;
+    background: #35353e;
+}
+
+
+img{
+    width: 200px;
+}
+header{
+    height: 500px;
+    background-image: url(../img/b24e5912c1420fb5b577bb9f3434afa5_t.jpeg);
+    /* background-size: cover; */
+    background-repeat: repeat-x;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+h1{
+    font-family: 'Cambria Math',sans-serif;
+    font-size: 64px;
+    flex-wrap: wrap;
+    gap: 48px;
+    padding: 100px 0;
+}
+section{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 48px;
+    padding: 100px 0;
+}
+
+h2{
+    font-family: 'Cambria Math',sans-serif;
+    font-size: 45px;
+    margin: 0;
+    width: 100%;
+    text-align: center;
+}
+#profile{
+    width: 900px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    gap: 48px;
+}
+
+#profile img{
+    width: 200px;
+    background: #19162c;
+    border-radius: 100%;
+}
+.profile-text{
+    width: 476px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.profile-name{
+    font-size: 30px;
+    font-weight: 700;
+    margin: 0;
+}
+.profile-description{
+    font-size: 25px;
+    margin: 0;
+    line-height: 1.6;
+}
+#skill{
+    background: #4d5063;
+    padding: 80px 0;
+}
+.skill-items{
+    display: flex;
+    justify-content: center;
+    gap: 80px;
+    width: 910px;
+    margin: auto;
+}
+.skill-item{
+    width: 250px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+}
+
+.skill-image{
+    width: 200px;
+    height: 200px;
+    background: #cfcfcf;
+}
+.skill-name{
+    font-size: 20px;
+    font-weight: 700;
+    margin: 0;
+}
+.skill-rate{
+    font-size: 20px;
+    margin: 0;
+}
+.skill-desc{
+    font-size: 16px;
+    margin: 0;
+    line-height: 1.4;
+}
+.work-items{
+    width: 1100px;
+    margin: auto;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 80px 100px;
+}
+.work-item{
+    width: 300px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+.work-thumb{
+    width: 300px;
+    height: 200px;
+    object-fit: cover;
+}
+#works{
+    background-image: url(../img/sky.png);
+}
+#works h3{
+    width: 100%;
+    font-size: 16px;
+    font-weight: 700;
+    margin: 0;
+}
+.work-links{
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2px;
+}
+.work-links a{
+    width: 148px;
+    padding: 8px 30px;
+    background: #000;
+    color: #fff;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    font-size: 14px;
+    transition: .3s;
+}
+.work-links a:nth-of-type(1):hover{
+    background: #a259ff;
+}
+.work-links a:nth-of-type(2):hover{
+    background: #666;
+}
+.work-links a:nth-of-type(3):hover{
+    background: #2f88ff;
+}
+.work-links a:nth-of-type(4):hover{
+    background: #ff2f32;
+}
+/* .work-links a[href="#"]:hover{
+    cursor: not-allowed;
+    background: #000;
+}
+.work-links a[href="#"]:active{
+    pointer-events: none;
+} */
+.work-links img{
+    width: 20px;
+    height: 20px;
+    object-fit: cover;
+    margin-right: 8px;
+}
+.section-inner{
+    text-align: center;
+}
+table {
+  width: 80%;
+  margin: 0 auto;
+  border-collapse: collapse;
+  border-spacing: 0;
+  background: #fff;
+}
+th, td {
+  padding: 1em;
+  border: 1px solid #3d5a6d;
+  color: #3d5a6d;
+}
+th {
+  background-color: #bfe1f6;
+}
+
+/*----- FORM（続きは8/28） -----*/
+form {
+  width: 80%;
+  margin: 0 auto;
+}
+
+form dt {
+  margin-bottom: 20px;
+}
+
+form dt,
+form label {
+  color: #fff;
+}
+
+form dt::before {
+  content: "◆";
+  margin-right: 10px;
+}
+
+form dd {
+  margin-bottom: 40px;
+  margin-left: 0;
+}
+
+
+input {
+  width: 100%;
+  border: none;
+  padding: .5em;
+  font-size: 1.1em;
+}
+
+input[type="radio"] {
+  width: 1em;
+  margin-left: 24px;
+  margin-right: 4px;
+}
+/* .submit-btn {
+  display: inline-block;
+  padding: 10px 20px;
+  background-color: #333;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+} */
+
+.submit-btn:hover {
+  background-color: #555;
+}
+
+.submit-btn  {
+  background-color: #3eb6bd;
+  margin: 40px auto 0;
+  display: block;
+  width: 70%;
+  padding: 20px;
+  color: #fff;
+  font-size: 20px;
+  text-decoration: none;
+}
+
+.form-img-area img {
+  width: 100%;
+}
+
+footer{
+    background: #666;
+    color: #fff;
+    text-align: center;
+    padding: 20px 0;
+}
+.copyright{
+    font-size: 14px;
+    margin: 0;
+}
+/* =========================
+   スクロールアニメーション
+========================= */
+
+.scroll-fade {
+  opacity: 0;
+  transform: translateY(60px);
+  transition: all 1s ease;
+}
+
+.scroll-fade.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+input, textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 16px;
+}
